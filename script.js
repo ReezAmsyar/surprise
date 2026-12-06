@@ -24,7 +24,6 @@ document.getElementById("continue-btn").addEventListener("click", () => {
 
 document.getElementById("yes-btn").addEventListener("click", () => showScreen("sure"));
 document.getElementById("no-btn").addEventListener("click", () => showScreen("gift"));
-
 document.getElementById("really-yes-btn").addEventListener("click", () => showScreen("really-sure"));
 
 document.getElementById("sure-no-btn").addEventListener("click", () => {
@@ -54,12 +53,10 @@ document.getElementById("close-modal").addEventListener("click", closeGiftModal)
 modal.addEventListener("click", (event) => {
   if (event.target === modal) closeGiftModal();
 });
-
 document.getElementById("claim-gift").addEventListener("click", () => {
   closeGiftModal();
   showScreen("final");
 });
-
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && modal.classList.contains("show")) closeGiftModal();
 });
