@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff0f5">
+  <meta name="description" content="A little surprise made just for Aisyahh.">
+  <title>A little surprise for Aisyahh ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkle sparkle-one">✦</div>
+  <div class="sparkle sparkle-two">♡</div>
+  <div class="sparkle sparkle-three">✧</div>
+  <main class="app-shell">
+    <div class="top-note">a tiny website made with love</div>
+
+    <section class="screen active" id="welcome" aria-labelledby="welcome-title">
+      <div class="illustration welcome-art" aria-hidden="true">
+        <span class="heart heart-a">♥</span><span class="heart heart-b">♡</span>
+        <div class="envelope">
+          <div class="letter"><span>for you</span><b>♡</b></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front"></div>
+        </div>
+        <span class="tiny-flower flower-a">✿</span><span class="tiny-flower flower-b">✿</span>
+      </div>
+      <p class="eyebrow">psst... someone has a message for you</p>
+      <h1 id="welcome-title">Hiii, <span class="script-name">aisyahh</span> ♡</h1>
+      <p class="description">I made a little something for you.<br>Wanna see? 🥺</p>
+      <button class="button primary" id="continue-btn">Continue <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="question" aria-labelledby="question-title">
+      <div class="cute-icon" aria-hidden="true">🥺</div>
+      <p class="eyebrow">be honest with me...</p>
+      <h1 id="question-title">Are you still sulking?</h1>
+      <p class="description">I just need to know hehe ♡</p>
+      <div class="button-row">
+        <button class="button yes-button" id="yes-btn">YES 😤</button>
+        <button class="button secondary" id="no-btn">NO ♡</button>
+      </div>
+      <p class="tiny-hint" id="question-hint">Choose carefully hehe.</p>
+    </section>
+
+    <section class="screen" id="sure" aria-labelledby="sure-title">
+      <div class="cute-icon" aria-hidden="true">🥹</div>
+      <p class="eyebrow">wait wait...</p>
+      <h1 id="sure-title">Are you sure?</h1>
+      <p class="description">Like... really sure you're still sulking? 👉👈</p>
+      <div class="button-row">
+        <button class="button yes-button" id="really-yes-btn">YES 😠</button>
+        <button class="button secondary" id="sure-no-btn">NO ♡</button>
+      </div>
+    </section>
+
+    <section class="screen" id="really-sure" aria-labelledby="really-title">
+      <div class="cute-icon wobble" aria-hidden="true">😭</div>
+      <p class="eyebrow">last chance, promise</p>
+      <h1 id="really-title">Are you REALLY sure?!</h1>
+      <p class="description">There's no YES button anymore... hehe.</p>
+      <button class="button secondary single-button" id="last-no-btn">NOOO, I'm not sulking ♡</button>
+      <p class="tiny-hint">I knew it. Come here 🤍</p>
+    </section>
+
+    <section class="screen" id="gift" aria-labelledby="gift-title">
+      <div class="cute-icon" aria-hidden="true">🎀</div>
+      <p class="eyebrow">one little thing before you go</p>
+      <h1 id="gift-title">I have a present for you!</h1>
+      <p class="description">It's not much, but I picked it just for you ♡</p>
+      <button class="gift-button" id="open-gift" aria-label="Open your present">
+        <span class="gift-bow">🎀</span>
+        <span class="gift-box">🎁</span>
+        <span class="gift-caption">tap to open</span>
+      </button>
+    </section>
+
+    <section class="screen" id="final" aria-labelledby="final-title">
+      <div class="final-hearts" aria-hidden="true">♡ ♥ ♡</div>
+      <div class="cute-icon" aria-hidden="true">💗</div>
+      <p class="eyebrow">mission accomplished hehe</p>
+      <h1 id="final-title">OKAYY I TAK MERAJUK DAH!!</h1>
+      <p class="description">Hehe, that's what I wanted to hear 🥰<br>Now send me your official announcement!</p>
+      <div class="message-card">
+        <span class="message-label">your message to me</span>
+        <p>“okayy i tak merajuk dah hehe ❤️”</p>
+        <div class="number-label">my WhatsApp number</div>
+        <strong>+60 13-200 4296</strong>
+      </div>
+      <a class="button whatsapp-button" id="whatsapp-link" href="#" target="_blank" rel="noopener">
+        <span class="wa-icon">◉</span> Send me a WhatsApp ♡
+      </a>
+      <p class="tiny-hint">I'll be waiting for your message 🤍</p>
+    </section>
+
+    <footer>made especially for aisyahh <span>♡</span></footer>
+  </main>
+
+  <div class="modal-backdrop" id="gift-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="close-modal" aria-label="Close">×</button>
+      <div class="modal-gift" aria-hidden="true">💝</div>
+      <p class="eyebrow">a little reminder</p>
+      <h2 id="modal-title">OKAYY I TAK MERAJUK DAH ♡</h2>
+      <p class="modal-copy">Hehe. Thank you for being here, Aisyahh. I hope this made you smile, even just a little. I love making you happy. 🤍</p>
+      <button class="button primary" id="claim-gift">Okay, one more thing ♡</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
